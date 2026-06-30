@@ -1,0 +1,123 @@
+/* Thiết lập cơ bản cho toàn bộ trang web */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #f7f9fa;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Bước 1 & 2: Định kiểu cho liên kết ẩn (Chỉ xuất hiện khi nhấn Tab) */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #0056b3;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    transition: top 0.2s;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Bước 5 & 9: Định kiểu cho thanh điều hướng nav và h1 */
+nav {
+    background-color: #1a252f;
+    padding: 15px;
+    text-align: center;
+}
+
+nav h1 {
+    color: #ffffff;
+    margin: 0 0 10px 0;
+    font-style: normal;
+}
+
+/* Bước 4: Định kiểu cho danh sách menu thành hàng ngang rộng 40% */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    width: 40%; /* Chiều rộng khoảng 40% theo yêu cầu */
+    text-align: center;
+    margin: 5px 0;
+}
+
+nav ul li a {
+    color: #00a8ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Bước 5: Định kiểu bộ chọn con cháu cho hình ảnh trong nav nhỏ xuống 10% */
+nav .nav-logo {
+    width: 10%;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+/* Định kiểu cho khu vực nội dung chính main */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+/* Bước 6: Thiết lập bộ chọn lớp .grid chia làm 2 cột */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 1fr; /* Một cột chiếm khoảng 40% */
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* Bước 6: Định kiểu cho ảnh bên trong grid rộng 100% của cột chứa nó */
+.grid-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Bước 4 & 7: Định màu nền cho h2 và h3 để kiểm tra độ tương phản màu sắc */
+h2, h3 {
+    background-color: #eef2f5;
+    padding: 10px;
+    color: #1a252f;
+}
+
+/* Bước 8 & 9: Thiết lập bộ chọn lớp .flex sử dụng Flexbox */
+.flex {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép các phần tử tự xuống hàng */
+    justify-content: space-between; /* Căn chỉnh phân phối đều */
+    align-items: stretch; /* Đảm bảo các hộp có chiều cao bằng nhau */
+    row-gap: 20px; /* Khoảng cách giữa các hàng */
+}
+
+.flex-item {
+    flex: 1 1 280px; /* Tự co giãn với kích thước cơ bản là 280px */
+    background-color: #f1f2f6;
+    padding: 15px;
+    border-radius: 6px;
+    margin: 5px;
+}
+
+/* Định kiểu cho chân trang footer */
+footer {
+    background-color: #1a252f;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
